@@ -1,0 +1,6 @@
+{
+  "RelayHost": "127.0.0.1",
+  "RelayUdpPort": 7789,
+  "SharedSecret": "CHANGE_THIS_SECRET",
+  "Protocol": "udp-json"
+}

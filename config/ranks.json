@@ -1,0 +1,32 @@
+{
+  "DefaultRank": {
+    "Tag": "",
+    "Color": "White"
+  },
+  "Ranks": [
+    {
+      "Name": "Owner",
+      "Permission": "mayhemchat.owner",
+      "Tag": "[Owner]",
+      "Color": "Red"
+    },
+    {
+      "Name": "Admin",
+      "Permission": "mayhemchat.admin",
+      "Tag": "[Admin]",
+      "Color": "Orange"
+    },
+    {
+      "Name": "Moderator",
+      "Permission": "mayhemchat.mod",
+      "Tag": "[Mod]",
+      "Color": "Cyan"
+    },
+    {
+      "Name": "VIP",
+      "Permission": "mayhemchat.vip",
+      "Tag": "[VIP]",
+      "Color": "Purple"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "PluginEnabled": true,
+  "ServerId": "island",
+  "ServerName": "The Island",
+  "ClusterName": "Mayhem ASA Cluster",
+  "ChatPrefix": "[Mayhem]",
+  "EnableCrossServerChat": true,
+  "EnableDiscordRelay": true,
+  "EnableAdminChat": true,
+  "EnableJoinLeaveMessages": true,
+  "EnableAntiSpam": true,
+  "AntiSpamSeconds": 3,
+  "ReloadCommand": "mc.reload",
+  "Commands": {
+    "Global": ["/global", "/g"],
+    "Admin": ["/adminchat", "/ac"],
+    "Reload": ["/mc reload"],
+    "Status": ["/mc status"]
+  }
+}

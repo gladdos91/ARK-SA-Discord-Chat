@@ -1,0 +1,11 @@
+{
+  "Enabled": true,
+  "BlockMessage": true,
+  "Replacement": "***",
+  "BadWords": [
+    "examplebadword"
+  ],
+  "BlockedPhrases": [
+    "discord.gg/badserver"
+  ]
+}

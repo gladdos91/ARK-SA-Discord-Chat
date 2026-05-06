@@ -1,0 +1,8 @@
+{
+  "Enabled": true,
+  "GameChatChannelId": "PUT_CHANNEL_ID_HERE",
+  "AdminChatChannelId": "PUT_ADMIN_CHANNEL_ID_HERE",
+  "DiscordToGamePrefix": "[Discord]",
+  "GameToDiscordFormat": "**[{server}] {player}:** {message}",
+  "AdminToDiscordFormat": "**[ADMIN:{server}] {player}:** {message}"
+}
